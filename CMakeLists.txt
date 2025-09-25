@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.0)
+project(lesson_11.3)
+add_library(Leaver SHARED Leaver.h Leaver.cpp)
+add_executable(Cliants Cliants.cpp)
+target_link_libraries(Cliants  Leaver)
